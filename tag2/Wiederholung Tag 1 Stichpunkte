@@ -1,0 +1,8 @@
+Logs, WebBrowser zum Aufrufen
+Mehrere Instanzen von WebSERVERN (nginx) gestartet, Auch gelöscht
+hub.docker.com - Quellen bewertet, Tags angeschaut, Vertrauenswürdigkeit
+Bei Tags NIE latest, dieses Etikett kann sich verändern. Heute Version 1.1.0 nächstes Jahr 1.5.0.
+Images - Abhängigkeiten bereits erfüllt, gleiche Startbedingungen Windows, Linux, Mac - kein "works on my machine"
+
+Wichtigkeit der Dokumentation zum Betrieb eines Images!!!
+
